@@ -150,12 +150,12 @@ The owner supplies the league/division identity and can rotate an existing varia
 Use repeated prospective seeds when evaluating policy quality; a single grade has sampling uncertainty.
 Do not mix reference-zero and calibration scores into one leaderboard.
 No game-owned commissioner or Conductor integration is required.
-See the platform's [league contract](https://github.com/Metta-AI/metta/blob/aaa330489a54e39408e840f33d90b32b006533d2/packages/coworld/src/coworld/docs/PLATFORM_LADDER_LEAGUE.md).
+See the platform's [league contract](https://github.com/softmax-universe/softmax/blob/aaa330489a54e39408e840f33d90b32b006533d2/packages/coworld/src/coworld/docs/PLATFORM_LADDER_LEAGUE.md).
 
-Relevant merged work: [scenario pool](https://app.graphite.dev/github/pr/Metta-AI/coworld-sugarscape/16),
-[Ruleset Studio](https://app.graphite.dev/github/pr/Metta-AI/coworld-sugarscape/18),
-[experiment runners](https://app.graphite.dev/github/pr/Metta-AI/coworld-sugarscape/39),
-[Eval ladders](https://app.graphite.dev/github/pr/Metta-AI/metta/27935).
+Relevant merged work: [scenario pool](https://app.graphite.dev/github/pr/softmax-universe/coworld-sugarscape/16),
+[Ruleset Studio](https://app.graphite.dev/github/pr/softmax-universe/coworld-sugarscape/18),
+[experiment runners](https://app.graphite.dev/github/pr/softmax-universe/coworld-sugarscape/39),
+[Eval ladders](https://app.graphite.dev/github/pr/softmax-universe/softmax/27935).
 
 ## Richmond GPU companion
 
@@ -191,13 +191,13 @@ Its real device probe requires exactly one allocated compatible GPU before the o
 The hosted manifest requests `g6.2xlarge` to select an L4 within that compiled architecture set.
 It preserves the platform's workload and egress placement constraints; no new node pool is required.
 Provider H100 qualification does not establish hosted L4 or Kubernetes execution.
-Use the qualified GPU image with `coworld build --compose compose.research-gpu.yaml --template coworld_manifest.gpu.json`.
+Build the GPU companion with `coworld build --compose compose.research-gpu.yaml --template coworld_manifest.gpu.json`.
 The fast certification fixture exercises the ordinary DTL container contract; it does not qualify the GPU paper method.
-The separate full native system workflow above supplies that proof.
+Qualification requires a completed run of the full 84-condition workflow above. Its completion receipt is outstanding.
 
 Hosted game GPU support is a separate platform change. The current deployed platform rejects game GPU requests.
 Do not infer hosted Kubernetes readiness from Docker or provider GPU qualification.
-The ten-paper replication evidence remains in [Metta-AI/sugarscape](https://app.graphite.dev/github/pr/Metta-AI/sugarscape/1).
+The ten-paper replication evidence remains in [softmax-universe/sugarscape](https://app.graphite.dev/github/pr/softmax-universe/sugarscape/1).
 
 Scientific evidence distinguishes source equivalence, public protocol execution,
 container execution, hosted certification and full campaign completion.
