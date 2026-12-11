@@ -7,7 +7,7 @@ Keep the current DTL/SugarLang variants and their protocol intact.
 Add study adapters that execute the audited paper implementations; a DTL configuration is not a substitute for a different engine.
 
 This is an implementation design, not a claim that the ten research variants are hosted or implemented.
-The research lives in [Metta-AI/sugarscape](https://github.com/Metta-AI/sugarscape), with [ten reviewed studies](https://app.graphite.dev/github/pr/Metta-AI/sugarscape/1).
+The research lives in [Metta-AI/sugarscape](https://github.com/Metta-AI/sugarscape), with [ten reviewed studies](https://github.com/softmax-universe/sugarscape/pull/1).
 The serving layer belongs in this repository, outside `archived/`.
 Do not move the research engines into the DTL submodule or silently change that submodule's upstream.
 
@@ -64,7 +64,7 @@ Every adapter still needs an in-container equivalence check against the retained
 
 Use subvariants only for scientifically meaningful protocol differences: for example, `brearcliffe-2020-released` and `brearcliffe-2020-paper-table`.
 Do not make each seed a new variant, or fold two conflicting parameter interpretations into an undocumented random choice.
-References: [study PR index](https://app.graphite.dev/github/pr/Metta-AI/sugarscape/1), [Brearcliffe](https://app.graphite.dev/github/pr/Metta-AI/sugarscape/23), [Dogan](https://app.graphite.dev/github/pr/Metta-AI/sugarscape/11).
+References: [study PR index](https://github.com/softmax-universe/sugarscape/pull/1), [Brearcliffe](https://github.com/softmax-universe/sugarscape/pull/23), [Dogan](https://github.com/softmax-universe/sugarscape/pull/11).
 
 ## Episode flow
 

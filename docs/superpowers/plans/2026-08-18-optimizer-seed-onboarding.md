@@ -160,7 +160,7 @@ Content: agent-as-guide framing; clone `Metta-AI/optimizer-seed` → `tools/add_
 
 - [ ] Replace "Under construction" copy: agent path primary (participation guide link unchanged), manual CLI block retained as the no-agent path; `RESOURCE_LINKS` gains `sugarscape-mixin` and `Metta-AI/coworld` COOKBOOK. Follow the page's existing copy voice; scoring copy still avoids exact formulas.
 - [ ] Run the web checks the repo defines (lint/typecheck for `web/softmax.com`).
-- [ ] Commit. **CONFIRM WITH JAMES** before push/PR (human-centered PR description; Graphite stack if applicable to metta flow).
+- [ ] Commit. **CONFIRM WITH JAMES** before pushing or opening a PR. Write the description for a human reviewer. For dependent PRs, follow the [Softmax GitHub stack guide](https://github.com/softmax-universe/softmax/blob/main/docs/ai/onboarding/services/github-stacks.md).
 
 ---
 
